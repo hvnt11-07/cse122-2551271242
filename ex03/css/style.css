@@ -1,0 +1,94 @@
+
+/* 1. DINH DANG NEN TOAN TRANG */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* 2. KHUNG BAI VIET */
+.bai-viet {
+    width: 820px;
+    max-width: 90%;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+}
+
+/* 3. TIEU DE */
+h1 {
+    text-align: center;
+    color: #0b3d5c;
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+/* 4. DOAN DAN NHAP SAPO */
+.sapo {
+    background: #0b3d5c;
+    color: #FFFFFF;
+    font-style: italic;
+    padding: 14px 18px;
+    border-radius: 6px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* 5. ANH NOI BEN PHAI */
+.anh-noi {
+    width: 260px;
+    float: right;
+    margin: 0 0 14px 18px;
+    border-radius: 6px;
+}
+
+/* 6. CAC DOAN THAN BAI */
+.than-bai {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 16px;
+    color: #000000;
+    margin: 12px 0;
+}
+
+/* 7. CHU CAI DAU DOAN PHONG TO */
+.than-bai::first-letter {
+    float: left;
+    font-size: 3rem;
+    font-weight: bold;
+    color: #0b3d5c;
+    line-height: 0.85;
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+/* 8. RESPONSIVE - MAN HINH NHO */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 0;
+        align-items: flex-start;
+    }
+
+    .bai-viet {
+        width: 95%;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        margin: 16px auto;
+    }
+}
