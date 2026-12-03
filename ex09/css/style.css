@@ -1,0 +1,114 @@
+body {
+  background-color: #EEF2F8;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 40px 24px;
+}
+
+/* Khung thẻ CV: 2 cột 280px | 1fr */
+.the-cv {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Cột trái: nền xanh chuyển sắc */
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  padding: 30px 24px;
+  text-align: center;
+}
+
+/* Avatar chữ tròn */
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  background-color: #FFFFFF;
+  color: #1565C0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.cot-trai h1 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.chuc-danh {
+  margin: 0 0 26px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* Danh sách liên hệ: căn trái */
+.lien-he {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  font-size: 12px;
+}
+
+.lien-he li {
+  margin-bottom: 14px;
+}
+
+/* Cột phải: nền trắng */
+.cot-phai {
+  background-color: #FFFFFF;
+  padding: 24px 28px;
+}
+
+.cot-phai section {
+  margin-bottom: 14px;
+}
+
+/* Tiêu đề mục cột phải */
+.cot-phai h3 {
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  color: #1565C0;
+  font-size: 15px;
+  border-bottom: 2px solid #e3ebf5;
+}
+
+.cot-phai p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #222222;
+}
+
+/* Kỹ năng: các thẻ chip bo tròn */
+.ky-nang {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ky-nang li {
+  background-color: #E3F0FD;
+  color: #1565C0;
+  font-size: 12px;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.cot-phai a {
+  color: #1565C0;
+}
