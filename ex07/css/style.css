@@ -1,0 +1,92 @@
+body {
+  background-color: #E9ECF1;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 24px;
+}
+
+/* Khung trang */
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề chính */
+header {
+  background-color: #C8102E;
+  color: #FFFFFF;
+  padding: 14px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+  background-color: #FBE3E8;
+  color: #C8102E;
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Thân bài: 1fr | 1px | 1fr */
+.than-bai {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  column-gap: 20px;
+  padding: 22px 22px 30px;
+}
+
+/* Hàng 1: vạch dọc + nửa phải */
+.vach-doc {
+  grid-column: 2;
+  grid-row: 1;
+  background-color: #DDDDDD;
+}
+
+.cot-phai {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+/* Hàng 2: cách thức nhận giải ở nửa trái */
+.cach-thuc {
+  grid-column: 1;
+  grid-row: 2;
+  margin-top: 22px;
+}
+
+/* Ảnh nổi góc phải trên */
+.cot-phai img {
+  float: right;
+  width: 180px;
+  height: auto;
+  margin: 0 0 10px 12px;
+}
+
+/* Tiêu đề mục */
+h2 {
+  color: #C8102E;
+  font-size: 13px;
+  margin: 6px 0 8px;
+}
+
+h2::before {
+  content: "\25A1\00a0"; /* ký tự □ */
+}
+
+ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  font-size: 13px;
+  line-height: 1.55;
+}
