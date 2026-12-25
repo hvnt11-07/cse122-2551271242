@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #F3F4FB;
+}
+
+/* ===== Khung ứng dụng ===== */
+.ung-dung {
+  width: 600px;
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Thanh tiêu đề ===== */
+header {
+  padding: 18px 24px;
+  color: #FFFFFF;
+  background-color: #6D28D9;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+header p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* ===== Thanh nhập liệu ===== */
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 18px 24px;
+  border-bottom: 1px solid #EDE9FE;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 14px;
+  font-size: 15px;
+  border: 1px solid #DDD6FE;
+  border-radius: 8px;
+}
+
+.thanh-nhap button {
+  padding: 11px 20px;
+  font-size: 15px;
+  color: #FFFFFF;
+  background-color: #6D28D9;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ===== Danh sách công việc ===== */
+#danh-sach {
+  margin: 0;
+  padding: 8px 24px;
+  list-style: none;
+}
+
+#danh-sach li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px dashed #EDE9FE;
+  cursor: pointer;
+}
+
+.o-kiem {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #A78BFA;
+  border-radius: 5px;
+}
+
+.ten-viec {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+/* Công việc đã hoàn thành */
+li.done .o-kiem {
+  background-color: #6D28D9;
+  border-color: #6D28D9;
+}
+
+li.done .ten-viec {
+  color: #9CA3AF;
+  text-decoration: line-through;
+}
+
+/* ===== Nút Xoá ===== */
+.nut-xoa {
+  padding: 5px 12px;
+  font-size: 14px;
+  color: #B91C1C;
+  background-color: #FDE2E2;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ===== Chân danh sách ===== */
+.chan-trang {
+  padding: 14px 24px 18px;
+  font-size: 14px;
+  color: #6B7280;
+}
