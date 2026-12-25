@@ -1,0 +1,111 @@
+/* ===== Bảng màu chế độ Sáng (mặc định) ===== */
+:root {
+  --nen: #ffffff;    /* nền trang */
+  --chu: #0f172a;    /* chữ */
+  --the: #f1f5f9;    /* nền thẻ */
+  --vien: #e2e8f0;   /* viền thẻ */
+  --nhan: #2563eb;   /* màu nhấn: tiêu đề thẻ, nút gạt */
+}
+
+/* ===== Chế độ Tối: chỉ ghi đè giá trị của 5 biến ===== */
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  background-color: var(--nen);
+  color: var(--chu);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* ===== Thanh đầu trang ===== */
+.thanh-dau {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+/* ===== Nút gạt ===== */
+.cong-gat {
+  position: relative;
+  flex-shrink: 0;                /* không bị bóp méo trên màn hình hẹp */
+  width: 64px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--nhan);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.cong-gat:focus-visible {
+  outline: 3px solid var(--chu);
+  outline-offset: 3px;
+}
+
+/* Chấm tròn trắng */
+.cong-gat::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  transition: transform 0.3s;
+}
+
+/* Trượt sang phải: 64 - 24 - 4 - 4 = 32px */
+body.toi .cong-gat::after {
+  transform: translateX(32px);
+}
+
+/* ===== Thẻ thông tin ===== */
+.the {
+  margin-bottom: 16px;
+  padding: 18px 20px;
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  background-color: var(--the);
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.the h2 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  color: var(--nhan);
+  transition: color 0.3s;
+}
+
+.the p {
+  margin: 0;
+}
+
+/* ===== Dòng trạng thái ===== */
+.trang-thai {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.7;
+}
