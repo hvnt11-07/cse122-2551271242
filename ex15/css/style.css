@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E5E7EB;
+}
+
+/* ===== Vỏ máy tính ===== */
+.may-tinh {
+  width: 320px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+  background-color: #111827;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Màn hình số ===== */
+.man-hinh {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  font-family: "Courier New", monospace;
+  text-align: right;
+  overflow-wrap: anywhere;
+  color: #4ADE80;
+  background-color: #022C22;
+  border-radius: 8px;
+}
+
+.phep-tinh {
+  min-height: 22px;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: bold;
+}
+
+/* ===== Bàn phím lưới 4 cột ===== */
+.luoi-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.luoi-phim button {
+  height: 52px;
+  font-size: 20px;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.luoi-phim button:hover {
+  filter: brightness(1.15);
+}
+
+.luoi-phim button:active {
+  transform: scale(0.96);
+}
+
+/* Nút 0 chiếm 2 ô ngang */
+.luoi-phim .rong {
+  grid-column: span 2;
+}
+
+/* ===== Nhóm màu nút bấm ===== */
+.luoi-phim .so {
+  background-color: #25313F;
+}
+
+.luoi-phim .op {
+  background-color: #0D6EFD;
+}
+
+.luoi-phim .bang {
+  background-color: #16A34A;
+}
+
+.luoi-phim .xoa {
+  background-color: #DC2626;
+}
