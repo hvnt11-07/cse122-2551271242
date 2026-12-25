@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 36px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #FFFFFF;
+  background-color: #0B1013;
+}
+
+.phong {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* ===== Khung trưng bày ảnh ===== */
+.khung-anh {
+  width: 380px;
+  max-width: 100%;
+  margin: 0 auto 20px;
+  padding: 28px 20px 18px;
+  text-align: center;
+  background-color: #1C2226;
+  border-radius: 12px;
+}
+
+/* ===== Chữ vàng ánh kim ===== */
+.chu-vang {
+  display: inline-block;
+  margin: 16px 0 0;
+  padding: 0 4px;
+  font-size: 28px;
+  font-style: italic;
+  background-image: linear-gradient(90deg, #C9A227, #FFF0A8, #C9A227);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ===== Thanh 13 nút ===== */
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.thanh-nut label {
+  padding: 9px 15px;
+  font-size: 14px;
+  background-color: #1C2226;
+  border: 1px solid #3A444B;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.thanh-nut label:hover {
+  background-color: #2B343A;
+}
+
+/* Ẩn chấm tròn của radio nhưng vẫn dùng được bằng bàn phím */
+.thanh-nut input {
+  position: absolute;
+  opacity: 0;
+}
+
+/* Nút đang được chọn */
+.thanh-nut label:has(input:checked) {
+  background-color: #0D6EFD;
+  border-color: #0D6EFD;
+}
+
+.thanh-nut label:has(input:focus-visible) {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+/* ===== Ảnh và các hiệu ứng =====
+   Mọi hiệu ứng dùng chung một dãy filter, mỗi nút chỉ đổi giá trị biến.
+   Nhờ dãy filter luôn giống nhau nên transition chuyển mượt được. */
+.khung-anh img {
+  --xam: 0;
+  --dao-mau: 0;
+  --tuong-phan: 1;
+  --do-sang: 1;
+  --mo: 0px;
+  --do-duc: 1;
+  --bong: 0 0 0 transparent;
+
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+  filter: invert(var(--dao-mau)) grayscale(var(--xam))
+          contrast(var(--tuong-phan)) brightness(var(--do-sang))
+          blur(var(--mo)) opacity(var(--do-duc))
+          drop-shadow(var(--bong));
+  transition: filter 0.5s, transform 0.5s;
+}
+
+/* Gray: grayscale(1) */
+.phong:has(#gray:checked) img {
+  --xam: 1;
+}
+
+/* Xray: invert(1) grayscale(1) */
+.phong:has(#xray:checked) img {
+  --dao-mau: 1;
+  --xam: 1;
+}
+
+/* Invert: invert(1) */
+.phong:has(#invert:checked) img {
+  --dao-mau: 1;
+}
+
+/* FlipH: lật ngang */
+.phong:has(#fliph:checked) img {
+  transform: scaleX(-1);
+}
+
+/* FlipV: lật dọc */
+.phong:has(#flipv:checked) img {
+  transform: scaleY(-1);
+}
+
+/* Glow: quầng sáng vàng */
+.phong:has(#glow:checked) img {
+  --bong: 0 0 14px #FFD700;
+}
+
+/* Ba loại bóng dùng màu sáng để nhìn rõ trên nền tối */
+/* Shadow: bóng mềm */
+.phong:has(#shadow:checked) img {
+  --bong: 6px 6px 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Bold Shadow: bóng cứng, không nhòe */
+.phong:has(#boldshadow:checked) img {
+  --bong: 7px 7px 0 #8A959C;
+}
+
+/* DropShadow: bóng đổ xa */
+.phong:has(#dropshadow:checked) img {
+  --bong: 20px 16px 5px rgba(255, 255, 255, 0.3);
+}
+
+/* Blur: blur(3px) */
+.phong:has(#blur:checked) img {
+  --mo: 3px;
+}
+
+/* Wave: bộ lọc SVG có id "song" kèm nghiêng ảnh */
+.phong:has(#wave:checked) img {
+  filter: url("#song");
+  transform: skewX(6deg);
+}
+
+/* Mask: contrast(1.8) brightness(0.85) */
+.phong:has(#mask:checked) img {
+  --tuong-phan: 1.8;
+  --do-sang: 0.85;
+}
+
+/* Alpha: opacity(0.4) */
+.phong:has(#alpha:checked) img {
+  --do-duc: 0.4;
+}

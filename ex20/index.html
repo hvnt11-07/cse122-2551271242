@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20 - Phòng thí nghiệm hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <main class="phong">
+
+    <!-- Khung trưng bày ảnh -->
+    <div class="khung-anh">
+      <img src="images/hoahong.gif" alt="Hoa hồng">
+      <p class="chu-vang">Special For You</p>
+    </div>
+
+    <!-- 13 nút hiệu ứng. Các ô radio cùng name nên mỗi lúc chỉ chọn được một -->
+    <div class="thanh-nut">
+      <label><input type="radio" name="hieu-ung" id="gray" checked>Gray</label>
+      <label><input type="radio" name="hieu-ung" id="xray">Xray</label>
+      <label><input type="radio" name="hieu-ung" id="invert">Invert</label>
+      <label><input type="radio" name="hieu-ung" id="fliph">FlipH</label>
+      <label><input type="radio" name="hieu-ung" id="flipv">FlipV</label>
+      <label><input type="radio" name="hieu-ung" id="glow">Glow</label>
+      <label><input type="radio" name="hieu-ung" id="shadow">Shadow</label>
+      <label><input type="radio" name="hieu-ung" id="boldshadow">Bold Shadow</label>
+      <label><input type="radio" name="hieu-ung" id="dropshadow">DropShadow</label>
+      <label><input type="radio" name="hieu-ung" id="blur">Blur</label>
+      <label><input type="radio" name="hieu-ung" id="wave">Wave</label>
+      <label><input type="radio" name="hieu-ung" id="mask">Mask</label>
+      <label><input type="radio" name="hieu-ung" id="alpha">Alpha</label>
+    </div>
+
+  </main>
+
+  <!-- Bộ lọc SVG cho hiệu ứng Wave: tạo nhiễu rồi dùng nhiễu để xô lệch ảnh -->
+  <svg width="0" height="0" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.01 0.05" numOctaves="2" result="nhieu"/>
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+</body>
+</html>
