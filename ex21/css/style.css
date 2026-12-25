@@ -27,7 +27,8 @@ body {
   align-items: center;
   gap: 16px;
   padding: 12px 20px;
-  background: #C62828 url("../images/Nen_banner.jpg") center / cover no-repeat;
+  /* Ảnh nền có sẵn chữ nên đặt sát bên phải để không đè lên tiêu đề */
+  background: #C62828 url("../images/Nen_banner.jpg") right center / auto 100% no-repeat;
   color: #FFFFFF;
 }
 
@@ -141,5 +142,12 @@ main h2 {
 
   .quang-cao img {
     width: 160px;
+  }
+}
+
+/* Màn hình không đủ rộng cho cả tiêu đề và ảnh nền: chỉ giữ nền đỏ */
+@media (max-width: 1000px) {
+  .banner {
+    background-image: none;
   }
 }
