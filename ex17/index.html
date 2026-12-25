@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 17 - Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- novalidate: tắt kiểm tra có sẵn của trình duyệt để dùng JavaScript -->
+  <form class="the-dk" id="form-dk" novalidate>
+    <h1>Đăng ký tài khoản</h1>
+    <p class="mo-ta">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+    <!-- Mỗi thẻ div.tb là dòng thông báo của ô nhập ngay phía trên -->
+    <label for="ho-ten">Họ và tên</label>
+    <input type="text" id="ho-ten" autocomplete="name">
+    <div class="tb" id="tb-ho-ten"></div>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" autocomplete="email">
+    <div class="tb" id="tb-email"></div>
+
+    <label for="mat-khau">Mật khẩu</label>
+    <input type="password" id="mat-khau" autocomplete="new-password">
+    <div class="tb" id="tb-mat-khau"></div>
+
+    <label for="xac-nhan">Xác nhận mật khẩu</label>
+    <input type="password" id="xac-nhan" autocomplete="new-password">
+    <div class="tb" id="tb-xac-nhan"></div>
+
+    <button type="submit">Đăng ký</button>
+    <p class="thanh-cong" id="thanh-cong"></p>
+  </form>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
