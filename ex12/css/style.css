@@ -23,7 +23,7 @@ body {
 .to-lich {
   padding: 16px;
   text-align: center;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Times New Roman", Times, serif;
   background-color: #FFFFFF;
   border: 1px solid #ccc;
   border-radius: 8px;
@@ -54,7 +54,7 @@ body {
 .chao {
   margin: 16px 0;
   text-align: center;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Times New Roman", Times, serif;
   font-size: 17px;
   font-style: italic;
   color: #C62828;
