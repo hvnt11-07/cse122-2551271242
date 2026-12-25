@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #F8FAFC;
+  color: #0F172A;
+}
+
+/* ===== Tiêu đề ===== */
+.tieu-de {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.tieu-de h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+
+.tieu-de p {
+  margin: 0;
+  font-size: 14px;
+  color: #64748B;
+}
+
+/* ===== Lưới 3 cột ===== */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ===== Ô chứa ảnh ===== */
+.o-anh {
+  position: relative;            /* làm mốc cho lớp phủ */
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;              /* cắt phần ảnh tràn ra khi phóng to */
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.15);
+}
+
+.o-anh img {
+  display: block;                /* bỏ khoảng trống nhỏ dưới ảnh */
+  width: 100%;
+  height: 180px;
+  object-fit: cover;             /* lấp đầy khung, không méo ảnh */
+  transform: scale(1.02);
+  transition: transform 0.4s ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.12);
+}
+
+/* ===== Lớp phủ tên địa danh ===== */
+.lop-phu {
+  position: absolute;
+  inset: auto 0 0 0;             /* dính vào đáy, trái và phải của ô */
+  padding: 10px 14px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+  color: #FFFFFF;
+  font-size: 15px;
+}
